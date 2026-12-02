@@ -4,6 +4,8 @@
 
 </div>
 
+<br />
+
 <div align="center">
 
 <img src="https://komarev.com/ghpvc/?username=AshwinSelvaraj-19&style=for-the-badge" alt="Profile Views" />
@@ -13,13 +15,16 @@
 </div>
 
 <br />
+<br />
 
 <img src="assets/section-about-full.svg" width="100%" alt="About Me" />
 
 <br />
+<br />
 
 <img src="assets/section-products-full.svg" width="100%" alt="Products and Projects" />
 
+<br />
 <br />
 
 <img src="assets/section-contribution.svg" width="100%" alt="Contribution Board" />
@@ -30,6 +35,7 @@
 
 </div>
 
+<br />
 <br />
 
 <img src="assets/section-arsenal.svg" width="100%" alt="Tech Arsenal" />
@@ -88,6 +94,7 @@
 </table>
 
 <br />
+<br />
 
 <div align="center">
 
@@ -99,6 +106,7 @@
 
 <p align="center"><a href="https://discord.gg/Y3HFsQ3m9m">🌐 Join Heaven Society</a> &nbsp;•&nbsp; <a href="https://disboard.org/server/1522597888096473349">View on DISBOARD</a></p>
 
+<br />
 <br />
 
 <img src="assets/section-connect.svg" width="100%" alt="Connect" />
