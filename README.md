@@ -78,15 +78,10 @@
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top" align="center">
+<td width="100%" valign="top" align="center" colspan="2">
 
 <h3>🛠️ Tools</h3>
 <img src="assets/icons/git.svg" width="48" height="48" alt="git" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/github.svg" width="48" height="48" alt="github" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/vscode.svg" width="48" height="48" alt="vscode" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/androidstudio.svg" width="48" height="48" alt="androidstudio" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/discordpy.svg" width="48" height="48" alt="discordpy" />
-
-</td>
-<td width="50%" valign="middle" align="center">
-
-<p><b>AI applications, desktop software, automation, cybersecurity, and modern web solutions.</b></p>
 
 </td>
 </tr>
