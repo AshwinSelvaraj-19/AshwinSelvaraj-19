@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="140" viewBox="0 0 854 140">
+  <defs>
+    <linearGradient id="bgf" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="accentf" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="0.5" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <rect width="854" height="140" rx="16" fill="url(#bgf)"/>
+  <rect x="0" y="0" width="854" height="3" fill="url(#accentf)"/>
+  <text x="427" y="62" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#F8FAFC" text-anchor="middle" letter-spacing="2">TAMIL NADU, INDIA</text>
+  <text x="427" y="90" font-family="Arial, sans-serif" font-size="13" fill="#94A3B8" text-anchor="middle">Building software that holds up under real conditions.</text>
+</svg>
