@@ -22,7 +22,7 @@
 <br />
 <br />
 
-<img src="assets/section-products-full.svg" width="100%" alt="Products and Projects" />
+<img src="assets/section-products-grid.svg" width="100%" alt="Products and Projects" />
 
 <br />
 <br />
