@@ -128,50 +128,43 @@ Continuously building new AI, cybersecurity, automation, productivity, and Disco
 <div align="center">
 
 ### 💻 Languages
-<img src="https://skillicons.dev/icons?i=python,js,html,css" />
+<img src="assets/icons/python.svg" width="48" height="48" alt="Python" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/javascript.svg" width="48" height="48" alt="JavaScript" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/html5.svg" width="48" height="48" alt="HTML" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/css3.svg" width="48" height="48" alt="CSS" />
 
 <br />
 
 ### ⚙️ Backend
-<img src="https://skillicons.dev/icons?i=nodejs,flask,fastapi,dotnet" />
+<img src="assets/icons/nodejs.svg" width="48" height="48" alt="Node.js" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/flask.svg" width="48" height="48" alt="Flask" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/fastapi.svg" width="48" height="48" alt="FastAPI" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/dotnet.svg" width="48" height="48" alt=".NET" />
 
 <br />
 
 ### 🤖 AI
-<img src="assets/icons/ollama.svg" width="48" height="48" alt="Ollama" />
-<img src="assets/icons/huggingface.svg" width="48" height="48" alt="Hugging Face" />
+<img src="assets/icons/ollama.svg" width="48" height="48" alt="Ollama" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/huggingface.svg" width="48" height="48" alt="Hugging Face" />
 
 <br />
 
 ### 🛡️ Cybersecurity
-<img src="https://skillicons.dev/icons?i=linux" />
-<img src="assets/icons/parrot.svg" width="48" height="48" alt="Parrot OS" />
-<img src="assets/icons/osint.svg" width="48" height="48" alt="OSINT" />
+<img src="assets/icons/linux.svg" width="48" height="48" alt="Linux" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/parrot.svg" width="48" height="48" alt="Parrot OS" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/osint.svg" width="48" height="48" alt="OSINT" />
 
 <br />
 
 ### 🗄️ Databases
-<img src="https://skillicons.dev/icons?i=supabase,mysql,mongodb" />
+<img src="assets/icons/supabase.svg" width="48" height="48" alt="Supabase" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/mysql.svg" width="48" height="48" alt="MySQL" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/mongodb.svg" width="48" height="48" alt="MongoDB" />
 
 <br />
 
 ### ☁️ DevOps
-<img src="https://skillicons.dev/icons?i=docker,netlify,vercel,githubactions" />
-<img src="assets/icons/railway.svg" width="48" height="48" alt="Railway" />
+<img src="assets/icons/docker.svg" width="48" height="48" alt="Docker" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/netlify.svg" width="48" height="48" alt="Netlify" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/vercel.svg" width="48" height="48" alt="Vercel" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/githubactions.svg" width="48" height="48" alt="GitHub Actions" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/railway.svg" width="48" height="48" alt="Railway" />
 
 <br />
 
 ### 🛠️ Tools
-<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,discord,discordjs" />
-<img src="assets/icons/discordpy.svg" width="48" height="48" alt="Discord.py" />
+<img src="assets/icons/git.svg" width="48" height="48" alt="Git" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/github.svg" width="48" height="48" alt="GitHub" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/vscode.svg" width="48" height="48" alt="VS Code" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/androidstudio.svg" width="48" height="48" alt="Android Studio" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/discordpy.svg" width="48" height="48" alt="Discord.py" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/discordjs.svg" width="48" height="48" alt="discord.js" />
 
 > **AI applications, desktop software, automation, cybersecurity, and modern web solutions.**
 
 </div>
 
 <br />
-
----
 
 ## 🌌 𝐇𝐄𝐀𝐕𝐄𝐍 𝐒𝐎𝐂𝐈𝐄𝐓𝐘 !
 
