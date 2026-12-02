@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="56" viewBox="0 0 854 56">
+  <defs>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="0.5" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="0.45" stop-color="#FFFFFF" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.35"/>
+    </linearGradient>
+    <radialGradient id="orb" cx="0.35" cy="0.3" r="0.9">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.45" stop-color="#7DD3FC"/>
+      <stop offset="1" stop-color="#0284C7"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="0.35" cy="0.3" r="0.9">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.45" stop-color="#FDE68A"/>
+      <stop offset="1" stop-color="#D97706"/>
+    </radialGradient>
+    <radialGradient id="orb3" cx="0.35" cy="0.3" r="0.9">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.45" stop-color="#C7D2FE"/>
+      <stop offset="1" stop-color="#4F46E5"/>
+    </radialGradient>
+    <clipPath id="barclip"><rect x="24" y="20" width="806" height="18" rx="9"/></clipPath>
+  </defs>
+  <rect x="30" y="40" width="794" height="6" rx="3" fill="#000000" opacity="0.35"/>
+  <rect x="24" y="20" width="806" height="18" rx="9" fill="url(#bar)"/>
+  <rect x="24" y="20" width="806" height="18" rx="9" fill="url(#glass)"/>
+  <rect x="34" y="21.5" width="786" height="2.5" rx="1.25" fill="#FFFFFF" opacity="0.65"/>
+  <g clip-path="url(#barclip)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="-120 0; 900 0" dur="4s" repeatCount="indefinite"/>
+      <polygon points="0,20 70,20 40,38 -30,38" fill="#FFFFFF" opacity="0.28"/>
+    </g>
+  </g>
+  <rect x="20" y="25" width="8" height="8" rx="2" fill="#FFFFFF" opacity="0.9" transform="rotate(45 24 29)"/>
+  <rect x="826" y="25" width="8" height="8" rx="2" fill="#FFFFFF" opacity="0.9" transform="rotate(45 830 29)"/>
+  <ellipse cx="150" cy="44" rx="11" ry="2.5" fill="#000000" opacity="0.3">
+    <animate attributeName="opacity" values="0.3;0.15;0.3" dur="2.2s" repeatCount="indefinite"/>
+  </ellipse>
+  <ellipse cx="427" cy="44" rx="8" ry="2" fill="#000000" opacity="0.3">
+    <animate attributeName="opacity" values="0.3;0.15;0.3" dur="2.2s" begin="1.1s" repeatCount="indefinite"/>
+  </ellipse>
+  <ellipse cx="704" cy="44" rx="11" ry="2.5" fill="#000000" opacity="0.3">
+    <animate attributeName="opacity" values="0.3;0.15;0.3" dur="2.2s" begin="0.7s" repeatCount="indefinite"/>
+  </ellipse>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -4; 0 0" dur="2.2s" repeatCount="indefinite"/>
+    <circle cx="150" cy="14" r="7" fill="url(#orb)"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -4; 0 0" dur="2.2s" begin="1.1s" repeatCount="indefinite"/>
+    <circle cx="427" cy="15" r="5" fill="url(#orb3)"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -4; 0 0" dur="2.2s" begin="0.7s" repeatCount="indefinite"/>
+    <circle cx="704" cy="14" r="7" fill="url(#orb2)"/>
+  </g>
+</svg>
