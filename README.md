@@ -1,6 +1,14 @@
 <div align="center">
 
-<img src="assets/header-v5.svg" width="100%" />
+<img src="assets/header-v6.svg" width="100%" />
+
+</div>
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=AshwinSelvaraj-19&style=for-the-badge" alt="Profile Views" />
+<img src="https://img.shields.io/github/followers/AshwinSelvaraj-19?style=for-the-badge" alt="Followers" />
+<img src="https://img.shields.io/github/stars/AshwinSelvaraj-19?style=for-the-badge" alt="Stars" />
 
 </div>
 
@@ -92,11 +100,7 @@
 <a href="mailto:ashwinselvaraj19@gmail.com"><img src="https://img.shields.io/badge/Email-FF2E63?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 <br />
-![Profile Views](assets/badge-visitors.svg)
-![Followers](assets/badge-followers.svg)
-![Stars](assets/badge-stars2.svg)
 
-<br />
 
 <img src="assets/footer-v4.svg" width="100%" />
 
