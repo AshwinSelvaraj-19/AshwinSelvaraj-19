@@ -68,13 +68,7 @@
 <br />
 <br />
 
-<div align="center">
-
-<img src="assets/heaven-society-logo.jpg" width="320" alt="Heaven Society logo" />
-
-</div>
-
-<img src="assets/section-heaven-full.svg" width="100%" alt="Heaven Society" />
+<img src="assets/section-heaven-live.svg" width="100%" alt="Heaven Society" />
 
 <p align="center"><a href="https://discord.gg/Y3HFsQ3m9m">🌐 Join Heaven Society</a> &nbsp;•&nbsp; <a href="https://disboard.org/server/1522597888096473349">View on DISBOARD</a></p>
 
