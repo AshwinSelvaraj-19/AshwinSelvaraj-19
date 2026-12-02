@@ -17,7 +17,7 @@
 <br />
 <br />
 
-<img src="assets/section-about-full.svg" width="100%" alt="About Me" />
+<img src="assets/section-about-v2.svg" width="100%" alt="About Me" />
 
 <br />
 <br />
