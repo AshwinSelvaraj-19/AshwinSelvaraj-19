@@ -14,17 +14,17 @@
 
 </div>
 
-<br />
+<img src="assets/divider-3d.svg" width="100%" alt="" />
 <br />
 
 <img src="assets/section-about-v2.svg" width="100%" alt="About Me" />
 
-<br />
+<img src="assets/divider-3d.svg" width="100%" alt="" />
 <br />
 
 <img src="assets/section-products-grid.svg" width="100%" alt="Products and Projects" />
 
-<br />
+<img src="assets/divider-3d.svg" width="100%" alt="" />
 <br />
 
 <img src="assets/section-contribution.svg" width="100%" alt="Contribution Board" />
@@ -35,7 +35,7 @@
 
 </div>
 
-<br />
+<img src="assets/divider-3d.svg" width="100%" alt="" />
 <br />
 
 <img src="assets/section-arsenal.svg" width="100%" alt="Tech Arsenal" />
@@ -52,7 +52,7 @@
 <img src="assets/icons/ollama.svg" width="52" height="52" alt="ollama" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/huggingface.svg" width="52" height="52" alt="huggingface" />
 
 ### 🛡️ Cybersecurity
-<img src="assets/icons/linux.svg" width="52" height="52" alt="linux" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/parrot-user.svg" width="52" height="52" alt="parrot" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/osint.svg" width="52" height="52" alt="osint" />
+<img src="assets/icons/linux.svg" width="52" height="52" alt="linux" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/parrot-user.svg" width="52" height="52" alt="parrot" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/osint-v2.svg" width="52" height="52" alt="osint" />
 
 ### 🗄️ Databases
 <img src="assets/icons/supabase.svg" width="52" height="52" alt="supabase" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/mysql.svg" width="52" height="52" alt="mysql" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/mongodb.svg" width="52" height="52" alt="mongodb" />
@@ -65,7 +65,7 @@
 
 </div>
 
-<br />
+<img src="assets/divider-3d.svg" width="100%" alt="" />
 <br />
 
 <img src="assets/section-heaven-live.svg" width="100%" alt="Heaven Society" />
@@ -77,7 +77,7 @@
 
 </div>
 
-<br />
+<img src="assets/divider-3d.svg" width="100%" alt="" />
 <br />
 
 <img src="assets/section-connect.svg" width="100%" alt="Connect" />
@@ -86,11 +86,11 @@
 
 <a href="https://github.com/AshwinSelvaraj-19"><img src="assets/connect/github.svg" width="64" height="64" alt="GitHub" /></a>&nbsp;&nbsp;&nbsp;<a href="https://ashwinselvaraj19.netlify.app/"><img src="assets/connect/portfolio.svg" width="64" height="64" alt="Portfolio" /></a>&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/ashwin-selvaraj-46b7913a9/"><img src="assets/connect/linkedin.svg" width="64" height="64" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;<a href="https://discord.gg/Y3HFsQ3m9m"><img src="assets/connect/discord.svg" width="64" height="64" alt="Discord" /></a>&nbsp;&nbsp;&nbsp;<a href="https://instagram.com/hvn.phoenix"><img src="assets/connect/instagram.svg" width="64" height="64" alt="Instagram" /></a>&nbsp;&nbsp;&nbsp;<a href="https://www.youtube.com/@phoenixlive19"><img src="assets/connect/youtube.svg" width="64" height="64" alt="YouTube" /></a>&nbsp;&nbsp;&nbsp;<a href="mailto:ashwinselvaraj19@gmail.com"><img src="assets/connect/email.svg" width="64" height="64" alt="Email" /></a>
 
+<img src="assets/divider-3d.svg" width="100%" alt="" />
 <br />
-
 
 <img src="assets/footer-v4.svg" width="100%" />
 
-
+<sub>Tamil Nadu, India — building software that holds up under real conditions.</sub>
 
 </div>
