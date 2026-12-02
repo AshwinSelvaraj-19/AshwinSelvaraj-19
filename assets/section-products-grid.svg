@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="680" viewBox="0 0 854 680">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="0.55" stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="0.5" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip"><rect x="2" y="2" width="850" height="676" rx="16"/></clipPath>
+  </defs>
+  <rect width="854" height="680" rx="16" fill="url(#bg)"/>
+  <rect x="2" y="2" width="850" height="676" rx="16" fill="url(#shine)" clip-path="url(#clip)">
+    <animate attributeName="x" values="-850;850;-850" dur="7s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="2" y="2" width="850" height="3" fill="url(#ac)" opacity="0.9"/>
+  <text x="48" y="64" font-family="'Arial Black', 'Segoe UI Black', 'Segoe UI', sans-serif" font-size="30" font-weight="900" fill="#F8FAFC" letter-spacing="1">🚀 Products &amp; Projects
+    <animate attributeName="opacity" values="0;1" dur="0.8s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" values="-16 0; 0 0" dur="0.8s" fill="freeze"/>
+  </text>
+  <rect x="48" y="80" width="120" height="4" rx="2" fill="url(#ac)">
+    <animate attributeName="width" values="0;120" dur="1s" begin="0.4s" fill="freeze"/>
+  </rect>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1" dur="0.7s" begin="0.30s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" values="0 12; 0 0" dur="0.7s" begin="0.30s" fill="freeze"/>
+    <rect x="40" y="108" width="390" height="170" rx="14" fill="#111B2E" stroke="#334155" stroke-width="1"/>
+    <rect x="40" y="108" width="390" height="3" rx="1.5" fill="url(#ac)" opacity="0.85"/>
+    <text x="60" y="146" font-family="Arial, sans-serif" font-size="22">🚗</text>
+    <rect x="318" y="124" width="92" height="22" rx="11" fill="#34D399" opacity="0.16"/>
+    <rect x="318" y="124" width="92" height="22" rx="11" fill="none" stroke="#34D399" stroke-width="1" opacity="0.55"/>
+    <text x="364" y="140" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#34D399" text-anchor="middle">Completed</text>
+    <text x="60" y="176" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">Smart Parking Management</text>
+    <text x="60" y="204" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#94A3B8">Web-based parking platform built</text>
+    <text x="60" y="226" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#94A3B8">with Supabase — vehicle tracking,</text>
+    <text x="60" y="248" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#94A3B8">token management, real-time ops.</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1" dur="0.7s" begin="0.48s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" values="0 12; 0 0" dur="0.7s" begin="0.48s" fill="freeze"/>
+    <rect x="424" y="108" width="390" height="170" rx="14" fill="#111B2E" stroke="#334155" stroke-width="1"/>
+    <rect x="424" y="108" width="390" height="3" rx="1.5" fill="url(#ac)" opacity="0.85"/>
+    <text x="444" y="146" font-family="Arial, sans-serif" font-size="22">🛡️</text>
+    <rect x="725" y="124" width="69" height="22" rx="11" fill="#F59E0B" opacity="0.16"/>
+    <rect x="725" y="124" width="69" height="22" rx="11" fill="none" stroke="#F59E0B" stroke-width="1" opacity="0.55"/>
+    <text x="760" y="140" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#F59E0B" text-anchor="middle">Active</text>
+    <text x="444" y="176" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">Threat Detection System</text>
+    <text x="444" y="204" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#94A3B8">AI-powered desktop antivirus —</text>
+    <text x="444" y="226" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#94A3B8">intelligent threat detection, modern</text>
+    <text x="444" y="248" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#94A3B8">security, real-time protection.</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1" dur="0.7s" begin="0.66s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" values="0 12; 0 0" dur="0.7s" begin="0.66s" fill="freeze"/>
+    <rect x="40" y="298" width="390" height="170" rx="14" fill="#111B2E" stroke="#334155" stroke-width="1"/>
+    <rect x="40" y="298" width="390" height="3" rx="1.5" fill="url(#ac)" opacity="0.85"/>
+    <text x="60" y="336" font-family="Arial, sans-serif" font-size="22">🎤</text>
+    <rect x="318" y="314" width="92" height="22" rx="11" fill="#34D399" opacity="0.16"/>
+    <rect x="318" y="314" width="92" height="22" rx="11" fill="none" stroke="#34D399" stroke-width="1" opacity="0.55"/>
+    <text x="364" y="330" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#34D399" text-anchor="middle">Completed</text>
+    <text x="60" y="366" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">Heaven Amplifier Mic</text>
+    <text x="60" y="394" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#94A3B8">Desktop mic enhancement — real-time</text>
+    <text x="60" y="416" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#94A3B8">DSP audio effects, preset</text>
+    <text x="60" y="438" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#94A3B8">management, secure licensing.</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1" dur="0.7s" begin="0.84s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" values="0 12; 0 0" dur="0.7s" begin="0.84s" fill="freeze"/>
+    <rect x="424" y="298" width="390" height="170" rx="14" fill="#111B2E" stroke="#334155" stroke-width="1"/>
+    <rect x="424" y="298" width="390" height="3" rx="1.5" fill="url(#ac)" opacity="0.85"/>
+    <text x="444" y="336" font-family="Arial, sans-serif" font-size="22">🚑</text>
+    <rect x="702" y="314" width="92" height="22" rx="11" fill="#34D399" opacity="0.16"/>
+    <rect x="702" y="314" width="92" height="22" rx="11" fill="none" stroke="#34D399" stroke-width="1" opacity="0.55"/>
+    <text x="748" y="330" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#34D399" text-anchor="middle">Completed</text>
+    <text x="444" y="366" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">Emergency Route Optimizer</text>
+    <text x="444" y="394" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#94A3B8">Intelligent route optimisation for</text>
+    <text x="444" y="416" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#94A3B8">faster emergency response through</text>
+    <text x="444" y="438" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#94A3B8">efficient path planning.</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1" dur="0.7s" begin="1.02s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" values="0 12; 0 0" dur="0.7s" begin="1.02s" fill="freeze"/>
+    <rect x="40" y="488" width="390" height="170" rx="14" fill="#111B2E" stroke="#334155" stroke-width="1"/>
+    <rect x="40" y="488" width="390" height="3" rx="1.5" fill="url(#ac)" opacity="0.85"/>
+    <text x="60" y="526" font-family="Arial, sans-serif" font-size="22">🛠️</text>
+    <rect x="281" y="504" width="129" height="22" rx="11" fill="#F59E0B" opacity="0.16"/>
+    <rect x="281" y="504" width="129" height="22" rx="11" fill="none" stroke="#F59E0B" stroke-width="1" opacity="0.55"/>
+    <text x="346" y="520" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#F59E0B" text-anchor="middle">In Development</text>
+    <text x="60" y="556" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">Discord Security and Anti-Nuke Application</text>
+    <text x="60" y="584" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#94A3B8">Moderation and server management</text>
+    <text x="60" y="606" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#94A3B8">bot — role automation, logging,</text>
+    <text x="60" y="628" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#94A3B8">utility commands, settings.</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1" dur="0.7s" begin="1.20s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" values="0 12; 0 0" dur="0.7s" begin="1.20s" fill="freeze"/>
+    <rect x="424" y="488" width="390" height="170" rx="14" fill="#111B2E" stroke="#334155" stroke-width="1"/>
+    <rect x="424" y="488" width="390" height="3" rx="1.5" fill="url(#ac)" opacity="0.85"/>
+    <text x="444" y="526" font-family="Arial, sans-serif" font-size="22">⚡</text>
+    <rect x="717" y="504" width="77" height="22" rx="11" fill="#38BDF8" opacity="0.16"/>
+    <rect x="717" y="504" width="77" height="22" rx="11" fill="none" stroke="#38BDF8" stroke-width="1" opacity="0.55"/>
+    <text x="756" y="520" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#38BDF8" text-anchor="middle">Ongoing</text>
+    <text x="444" y="556" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">More Coming Soon</text>
+    <text x="444" y="584" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#94A3B8">Continuously building new AI,</text>
+    <text x="444" y="606" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#94A3B8">cybersecurity, automation,</text>
+    <text x="444" y="628" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#94A3B8">productivity and Discord software.</text>
+  </g>
+</svg>
