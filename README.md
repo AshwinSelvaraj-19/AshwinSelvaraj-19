@@ -12,7 +12,7 @@
 
 <br />
 
-## 🧠 𝙰𝚋𝚘𝚞𝚝 𝙼𝚎
+<img src="assets/section-about.svg" width="100%" alt="About Me" />
 
 <table>
 <tr>
@@ -42,7 +42,7 @@ I’m a developer who enjoys turning ideas into real, working software — <b>we
 
 ---
 
-## 🚀 𝙿𝚛𝚘𝚍𝚞𝚌𝚝𝚜 & 𝙿𝚛𝚘𝚓𝚎𝚌𝚝𝚜
+<img src="assets/section-products.svg" width="100%" alt="Products and Projects" />
 
 <table>
 <tr>
@@ -111,7 +111,7 @@ Continuously building new AI, cybersecurity, automation, productivity, and Disco
 
 ---
 
-## 📊 𝐂𝐨𝐧𝐭𝐫𝐢𝐛𝐮𝐭𝐢𝐨𝐧 𝐁𝐨𝐚𝐫𝐝
+<img src="assets/section-contribution.svg" width="100%" alt="Contribution Board" />
 
 <div align="center">
 
@@ -123,7 +123,7 @@ Continuously building new AI, cybersecurity, automation, productivity, and Disco
 
 ---
 
-## ⚙️ 𝐓𝐞𝐜𝐡 𝐀𝐫𝐬𝐞𝐧𝐚𝐥
+<img src="assets/section-arsenal.svg" width="100%" alt="Tech Arsenal" />
 
 <div align="center">
 
@@ -166,7 +166,7 @@ Continuously building new AI, cybersecurity, automation, productivity, and Disco
 
 <br />
 
-## 🌌 𝐇𝐄𝐀𝐕𝐄𝐍 𝐒𝐎𝐂𝐈𝐄𝐓𝐘 !
+<img src="assets/section-heaven.svg" width="100%" alt="Heaven Society" />
 
 <p align="center"><samp>🎮 GAME • 💬 CONNECT • 🌌 BELONG</samp></p>
 <p align="center"><strong>╰┈➤ 𝐅𝐎𝐔𝐍𝐃𝐄𝐑 &nbsp; 𝐎𝐅 &nbsp; 𝐇𝐄𝐀𝐕𝐄𝐍 &nbsp; 𝐒𝐎𝐂𝐈𝐄𝐓𝐘 !</strong></p>
@@ -177,7 +177,7 @@ Continuously building new AI, cybersecurity, automation, productivity, and Disco
 
 ---
 
-## 🔗 𝐂𝐨𝐧𝐧𝐞𝐜𝐭
+<img src="assets/section-connect.svg" width="100%" alt="Connect" />
 
 <div align="center">
 
