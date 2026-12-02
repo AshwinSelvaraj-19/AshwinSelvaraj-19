@@ -68,15 +68,15 @@
 <br />
 
 ### 🤖 AI
-<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+<img src="assets/icons/ollama.svg" width="48" height="48" alt="Ollama" />
+<img src="assets/icons/huggingface.svg" width="48" height="48" alt="Hugging Face" />
 
 <br />
 
 ### 🛡️ Cybersecurity
 <img src="https://skillicons.dev/icons?i=linux" />
-<img src="https://img.shields.io/badge/Parrot_OS-FF6B35?style=for-the-badge&logo=parrot&logoColor=white" alt="Parrot OS" />
-<img src="https://img.shields.io/badge/OSINT-FF2E63?style=for-the-badge&logo=shield&logoColor=white" alt="OSINT" />
+<img src="assets/icons/parrot.svg" width="48" height="48" alt="Parrot OS" />
+<img src="assets/icons/osint.svg" width="48" height="48" alt="OSINT" />
 
 <br />
 
@@ -87,14 +87,14 @@
 
 ### ☁️ DevOps
 <img src="https://skillicons.dev/icons?i=docker,netlify,vercel,githubactions" />
-<img src="https://img.shields.io/badge/Railway-000000?style=for-the-badge&logo=railway&logoColor=white" alt="Railway" />
-<img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white" alt="Render" />
+<img src="assets/icons/railway.svg" width="48" height="48" alt="Railway" />
+<img src="assets/icons/render.svg" width="48" height="48" alt="Render" />
 
 <br />
 
 ### 🛠️ Tools
 <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,discord,discordjs" />
-<img src="https://img.shields.io/badge/Discord.py-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord.py" />
+<img src="assets/icons/discordpy.svg" width="48" height="48" alt="Discord.py" />
 
 > **AI applications, desktop software, automation, cybersecurity, and modern web solutions.**
 
