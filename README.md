@@ -88,7 +88,6 @@
 ### ☁️ DevOps
 <img src="https://skillicons.dev/icons?i=docker,netlify,vercel,githubactions" />
 <img src="assets/icons/railway.svg" width="48" height="48" alt="Railway" />
-<img src="assets/icons/render.svg" width="48" height="48" alt="Render" />
 
 <br />
 
