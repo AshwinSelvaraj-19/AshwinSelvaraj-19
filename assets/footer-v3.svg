@@ -1,8 +1,8 @@
 
       <svg
         width="854"
-        height="120"
-        viewBox="0 0 854 120"
+        height="150"
+        viewBox="0 0 854 150"
         xmlns="http://www.w3.org/2000/svg"
       >
         <style>
@@ -11,14 +11,14 @@
     </style>
         <svg
           xmlns="http://www.w3.org/2000/svg"
-          viewBox="0 0 854 120"
+          viewBox="0 0 854 150"
         >
           <defs>
               <linearGradient id="linear" x1="0%" y1="0%" x2="100%" y2="0%">
                 <stop offset="0%" stop-color="#FF2E63"/><stop offset="50%" stop-color="#FF6B35"/><stop offset="100%" stop-color="#FFC300"/>
               </linearGradient>
             </defs>
-          <path fill="url(#linear)"  fill-opacity="1" d="M 61 0 L 793 0 Q 854 0 854 61 L 854 59 Q 854 120 793 120 L 61 120 Q 0 120 0 59 L 0 61 Q 0 0 61 0 z"></path>
+          <path fill="url(#linear)"  fill-opacity="1" d="M 61 0 L 793 0 Q 854 0 854 61 L 854 89 Q 854 150 793 150 L 61 150 Q 0 150 0 89 L 0 61 Q 0 0 61 0 z"></path>
         </svg>
          
         
