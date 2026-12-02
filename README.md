@@ -2,12 +2,6 @@
 
 <img src="assets/header-v4.svg" width="100%" />
 
-<img src="assets/typing-v4.svg" width="100%" alt="Typing SVG" />
-
-![Profile Views](assets/badge-views.svg)
-![Followers](assets/badge-followers.svg)
-![Stars](assets/badge-stars.svg)
-
 </div>
 
 <br />
