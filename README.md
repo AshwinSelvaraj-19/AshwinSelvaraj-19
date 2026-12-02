@@ -34,44 +34,63 @@
 
 <img src="assets/section-arsenal.svg" width="100%" alt="Tech Arsenal" />
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
 
-### 💻 Languages
-<img src="assets/icons/python.svg" width="48" height="48" alt="Python" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/javascript.svg" width="48" height="48" alt="JavaScript" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/html5.svg" width="48" height="48" alt="HTML" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/css3.svg" width="48" height="48" alt="CSS" />
+<h3>💻 Languages</h3>
+<img src="assets/icons/python.svg" width="48" height="48" alt="python" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/javascript.svg" width="48" height="48" alt="javascript" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/html5.svg" width="48" height="48" alt="html5" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/css3.svg" width="48" height="48" alt="css3" />
 
-<br />
+</td>
+<td width="50%" valign="top" align="center">
 
-### ⚙️ Backend
-<img src="assets/icons/nodejs.svg" width="48" height="48" alt="Node.js" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/flask.svg" width="48" height="48" alt="Flask" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/fastapi.svg" width="48" height="48" alt="FastAPI" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/dotnet.svg" width="48" height="48" alt=".NET" />
+<h3>⚙️ Backend</h3>
+<img src="assets/icons/nodejs.svg" width="48" height="48" alt="nodejs" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/flask.svg" width="48" height="48" alt="flask" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/fastapi.svg" width="48" height="48" alt="fastapi" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/dotnet.svg" width="48" height="48" alt="dotnet" />
 
-<br />
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
 
-### 🤖 AI
-<img src="assets/icons/ollama.svg" width="48" height="48" alt="Ollama" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/huggingface.svg" width="48" height="48" alt="Hugging Face" />
+<h3>🤖 AI</h3>
+<img src="assets/icons/ollama.svg" width="48" height="48" alt="ollama" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/huggingface.svg" width="48" height="48" alt="huggingface" />
 
-<br />
+</td>
+<td width="50%" valign="top" align="center">
 
-### 🛡️ Cybersecurity
-<img src="assets/icons/linux.svg" width="48" height="48" alt="Linux" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/parrot.svg" width="48" height="48" alt="Parrot OS" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/osint.svg" width="48" height="48" alt="OSINT" />
+<h3>🛡️ Cybersecurity</h3>
+<img src="assets/icons/linux.svg" width="48" height="48" alt="linux" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/parrot.svg" width="48" height="48" alt="parrot" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/osint.svg" width="48" height="48" alt="osint" />
 
-<br />
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
 
-### 🗄️ Databases
-<img src="assets/icons/supabase.svg" width="48" height="48" alt="Supabase" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/mysql.svg" width="48" height="48" alt="MySQL" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/mongodb.svg" width="48" height="48" alt="MongoDB" />
+<h3>🗄️ Databases</h3>
+<img src="assets/icons/supabase.svg" width="48" height="48" alt="supabase" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/mysql.svg" width="48" height="48" alt="mysql" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/mongodb.svg" width="48" height="48" alt="mongodb" />
 
-<br />
+</td>
+<td width="50%" valign="top" align="center">
 
-### ☁️ DevOps
-<img src="assets/icons/docker.svg" width="48" height="48" alt="Docker" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/netlify.svg" width="48" height="48" alt="Netlify" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/vercel.svg" width="48" height="48" alt="Vercel" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/githubactions.svg" width="48" height="48" alt="GitHub Actions" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/railway.svg" width="48" height="48" alt="Railway" />
+<h3>☁️ DevOps</h3>
+<img src="assets/icons/docker.svg" width="48" height="48" alt="docker" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/netlify.svg" width="48" height="48" alt="netlify" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/vercel.svg" width="48" height="48" alt="vercel" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/githubactions.svg" width="48" height="48" alt="githubactions" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/railway.svg" width="48" height="48" alt="railway" />
 
-<br />
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
 
-### 🛠️ Tools
-<img src="assets/icons/git.svg" width="48" height="48" alt="Git" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/github.svg" width="48" height="48" alt="GitHub" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/vscode.svg" width="48" height="48" alt="VS Code" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/androidstudio.svg" width="48" height="48" alt="Android Studio" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/discordpy.svg" width="48" height="48" alt="Discord.py" />
+<h3>🛠️ Tools</h3>
+<img src="assets/icons/git.svg" width="48" height="48" alt="git" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/github.svg" width="48" height="48" alt="github" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/vscode.svg" width="48" height="48" alt="vscode" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/androidstudio.svg" width="48" height="48" alt="androidstudio" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/discordpy.svg" width="48" height="48" alt="discordpy" />
 
-> **AI applications, desktop software, automation, cybersecurity, and modern web solutions.**
+</td>
+<td width="50%" valign="middle" align="center">
 
-</div>
+<p><b>AI applications, desktop software, automation, cybersecurity, and modern web solutions.</b></p>
+
+</td>
+</tr>
+</table>
 
 <br />
 
