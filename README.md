@@ -42,25 +42,25 @@
 
 <div align="center">
 
-<img src="assets/arsenal/cat-languages.svg" width="420" alt="Languages" />
+<img src="assets/arsenal/cat-languages-v2.svg" width="420" alt="Languages" />
 <img src="assets/icons/python.svg" width="52" height="52" alt="python" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/javascript.svg" width="52" height="52" alt="javascript" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/html5.svg" width="52" height="52" alt="html5" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/css3.svg" width="52" height="52" alt="css3" />
 
-<img src="assets/arsenal/cat-backend.svg" width="420" alt="Backend" />
+<img src="assets/arsenal/cat-backend-v2.svg" width="420" alt="Backend" />
 <img src="assets/icons/nodejs.svg" width="52" height="52" alt="nodejs" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/flask-original.svg" width="52" height="52" alt="flask" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/fastapi.svg" width="52" height="52" alt="fastapi" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/dotnet.svg" width="52" height="52" alt="dotnet" />
 
-<img src="assets/arsenal/cat-ai.svg" width="420" alt="AI" />
+<img src="assets/arsenal/cat-ai-v2.svg" width="420" alt="AI" />
 <img src="assets/icons/ollama.svg" width="52" height="52" alt="ollama" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/huggingface.svg" width="52" height="52" alt="huggingface" />
 
-<img src="assets/arsenal/cat-cybersecurity.svg" width="420" alt="Cybersecurity" />
+<img src="assets/arsenal/cat-cybersecurity-v2.svg" width="420" alt="Cybersecurity" />
 <img src="assets/icons/linux.svg" width="52" height="52" alt="linux" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/parrot-user.svg" width="52" height="52" alt="parrot" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/osint-v2.svg" width="52" height="52" alt="osint" />
 
-<img src="assets/arsenal/cat-databases.svg" width="420" alt="Databases" />
+<img src="assets/arsenal/cat-databases-v2.svg" width="420" alt="Databases" />
 <img src="assets/icons/supabase.svg" width="52" height="52" alt="supabase" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/mysql.svg" width="52" height="52" alt="mysql" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/mongodb.svg" width="52" height="52" alt="mongodb" />
 
-<img src="assets/arsenal/cat-devops.svg" width="420" alt="DevOps" />
+<img src="assets/arsenal/cat-devops-v2.svg" width="420" alt="DevOps" />
 <img src="assets/icons/docker.svg" width="52" height="52" alt="docker" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/netlify.svg" width="52" height="52" alt="netlify" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/vercel-user.svg" width="52" height="52" alt="vercel" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/railway.svg" width="52" height="52" alt="railway" />
 
-<img src="assets/arsenal/cat-tools.svg" width="420" alt="Tools" />
+<img src="assets/arsenal/cat-tools-v2.svg" width="420" alt="Tools" />
 <img src="assets/icons/git.svg" width="52" height="52" alt="git" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/github.svg" width="52" height="52" alt="github" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/vscode.svg" width="52" height="52" alt="vscode" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/androidstudio-2023.svg" width="52" height="52" alt="androidstudio" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/discordpy.svg" width="52" height="52" alt="discordpy" />
 
 </div>
