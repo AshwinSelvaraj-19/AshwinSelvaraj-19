@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="52" height="52" viewBox="0 0 52 52">
+  <defs>
+    <clipPath id="lens"><circle cx="23" cy="23" r="14"/></clipPath>
+  </defs>
+  <rect width="52" height="52" rx="10" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <g clip-path="url(#lens)">
+    <ellipse cx="23" cy="23" rx="5" ry="14" fill="none" stroke="#38BDF8" stroke-width="1.5"/>
+    <ellipse cx="23" cy="23" rx="10.5" ry="14" fill="none" stroke="#38BDF8" stroke-width="1.2" opacity="0.7"/>
+    <line x1="9" y1="23" x2="37" y2="23" stroke="#38BDF8" stroke-width="1.2" opacity="0.7"/>
+    <line x1="11" y1="16" x2="35" y2="16" stroke="#38BDF8" stroke-width="1" opacity="0.5"/>
+    <line x1="11" y1="30" x2="35" y2="30" stroke="#38BDF8" stroke-width="1" opacity="0.5"/>
+    <circle cx="28" cy="17" r="1.6" fill="#38BDF8"/>
+  </g>
+  <circle cx="23" cy="23" r="14" fill="#FFFFFF" fill-opacity="0.04" stroke="#F8FAFC" stroke-width="3"/>
+  <line x1="33.5" y1="33.5" x2="43" y2="43" stroke="#F59E0B" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M41 7 A19 19 0 0 1 47 17" fill="none" stroke="#818CF8" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="41" cy="7" r="1.8" fill="#818CF8"/>
+</svg>
