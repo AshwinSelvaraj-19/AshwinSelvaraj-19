@@ -150,7 +150,7 @@
 
 <br />
 
-## 🌌 𝐇𝐄𝟒𝐕𝐄𝐍 𝐒𝐎𝐂𝐈𝐄𝐓𝐘 !
+## 🌌 𝐇𝐄𝐀𝐕𝐄𝐍 𝐒𝐎𝐂𝐈𝐄𝐓𝐘 !
 
 <p align="center">
   <img src="assets/typing-heaven.svg" alt="Typing SVG" />
