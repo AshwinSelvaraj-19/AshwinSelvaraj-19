@@ -158,7 +158,7 @@ Continuously building new AI, cybersecurity, automation, productivity, and Disco
 <br />
 
 ### 🛠️ Tools
-<img src="assets/icons/git.svg" width="48" height="48" alt="Git" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/github.svg" width="48" height="48" alt="GitHub" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/vscode.svg" width="48" height="48" alt="VS Code" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/androidstudio.svg" width="48" height="48" alt="Android Studio" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/discordpy.svg" width="48" height="48" alt="Discord.py" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/discordjs.svg" width="48" height="48" alt="discord.js" />
+<img src="assets/icons/git.svg" width="48" height="48" alt="Git" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/github.svg" width="48" height="48" alt="GitHub" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/vscode.svg" width="48" height="48" alt="VS Code" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/androidstudio.svg" width="48" height="48" alt="Android Studio" />&nbsp;&nbsp;&nbsp;<img src="assets/icons/discordpy.svg" width="48" height="48" alt="Discord.py" />
 
 > **AI applications, desktop software, automation, cybersecurity, and modern web solutions.**
 
