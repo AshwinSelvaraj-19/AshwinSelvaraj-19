@@ -91,6 +91,6 @@
 
 <img src="assets/footer-v4.svg" width="100%" />
 
-<sub>Tamil Nadu, India — building software that holds up under real conditions.</sub>
+
 
 </div>
