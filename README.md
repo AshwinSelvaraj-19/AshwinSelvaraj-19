@@ -70,7 +70,12 @@
 
 <img src="assets/section-heaven-live.svg" width="100%" alt="Heaven Society" />
 
-<p align="center"><a href="https://discord.gg/Y3HFsQ3m9m">🌐 Join Heaven Society</a> &nbsp;•&nbsp; <a href="https://disboard.org/server/1522597888096473349">View on DISBOARD</a></p>
+<div align="center">
+
+<a href="https://discord.gg/Y3HFsQ3m9m"><img src="https://img.shields.io/badge/Join_Heaven_Society-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join Heaven Society" /></a>
+<a href="https://disboard.org/server/1522597888096473349"><img src="https://img.shields.io/badge/View_on_DISBOARD-FF6B35?style=for-the-badge&logoColor=white" alt="View on DISBOARD" /></a>
+
+</div>
 
 <br />
 <br />
