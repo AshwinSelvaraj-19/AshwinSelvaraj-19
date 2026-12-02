@@ -58,7 +58,7 @@
 <img src="assets/icons/supabase.svg" width="52" height="52" alt="supabase" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/mysql.svg" width="52" height="52" alt="mysql" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/mongodb.svg" width="52" height="52" alt="mongodb" />
 
 ### ☁️ DevOps
-<img src="assets/icons/docker.svg" width="52" height="52" alt="docker" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/netlify.svg" width="52" height="52" alt="netlify" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/vercel.svg" width="52" height="52" alt="vercel" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/railway.svg" width="52" height="52" alt="railway" />
+<img src="assets/icons/docker.svg" width="52" height="52" alt="docker" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/netlify.svg" width="52" height="52" alt="netlify" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/vercel-user.svg" width="52" height="52" alt="vercel" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/railway.svg" width="52" height="52" alt="railway" />
 
 ### 🛠️ Tools
 <img src="assets/icons/git.svg" width="52" height="52" alt="git" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/github.svg" width="52" height="52" alt="github" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/vscode.svg" width="52" height="52" alt="vscode" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/androidstudio-2023.svg" width="52" height="52" alt="androidstudio" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/discordpy.svg" width="52" height="52" alt="discordpy" />
