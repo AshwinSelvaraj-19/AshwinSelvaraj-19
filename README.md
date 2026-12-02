@@ -98,25 +98,49 @@
 
 ### 💻 Programming Languages
 
-<img src="https://skillicons.dev/icons?i=python,cpp,javascript,html,css" />
+<img src="https://skillicons.dev/icons?i=python,js,html,css" />
+
+<br /><br />
+
+### ⚙️ Backend & Frameworks
+
+<img src="https://skillicons.dev/icons?i=nodejs,flask,fastapi,dotnet" />
+
+<br /><br />
+
+### 🤖 AI & Machine Learning
+
+<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+
+<br /><br />
+
+### 🛡️ Cybersecurity & OS
+
+<img src="https://skillicons.dev/icons?i=linux" />
+<img src="https://img.shields.io/badge/Parrot_OS-00F7FF?style=for-the-badge&logo=parrot&logoColor=black" alt="Parrot OS" />
+<img src="https://img.shields.io/badge/OSINT-7B61FF?style=for-the-badge&logo=shield&logoColor=white" alt="OSINT" />
 
 <br /><br />
 
 ### 🗄️ Databases
 
-<img src="https://skillicons.dev/icons?i=supabase,postgres,mysql" />
+<img src="https://skillicons.dev/icons?i=supabase,mysql,mongodb" />
+
+<br /><br />
+
+### ☁️ DevOps & Platforms
+
+<img src="https://skillicons.dev/icons?i=docker,netlify,vercel,githubactions" />
+<img src="https://img.shields.io/badge/Railway-000000?style=for-the-badge&logo=railway&logoColor=white" alt="Railway" />
+<img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white" alt="Render" />
 
 <br /><br />
 
 ### 🛠️ Development Tools
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
-
-<br /><br />
-
-### ☁️ Platforms & Environment
-
-<img src="https://skillicons.dev/icons?i=docker,netlify,railway" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,discord,discordjs" />
+<img src="https://img.shields.io/badge/Discord.py-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord.py" />
 
 <br /><br />
 
