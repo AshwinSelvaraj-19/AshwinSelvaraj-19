@@ -10,11 +10,17 @@
 
 </div>
 
+<br />
+
 ## 🧠 𝐀𝐛𝐨𝐮𝐭 𝐌𝐞
 
 <p align="center">I’m a developer who enjoys turning ideas into real, working software — <b>web, desktop, and cloud</b>, exploring <b>AI, cybersecurity, automation, and backend systems</b>.</p>
 
 <p align="center">⚡ Build what I’m curious about • 🧠 Learn by experimenting • 🔧 Improve through real projects</p>
+
+<br />
+
+---
 
 ## 🚀 𝐏𝐫𝐨𝐝𝐮𝐜𝐭𝐬 & 𝐏𝐫𝐨𝐣𝐞𝐜𝐭𝐬
 
@@ -31,6 +37,10 @@
 
 </div>
 
+<br />
+
+---
+
 ## 📊 𝐂𝐨𝐧𝐭𝐫𝐢𝐛𝐮𝐭𝐢𝐨𝐧 𝐁𝐨𝐚𝐫𝐝
 
 <div align="center">
@@ -39,6 +49,10 @@
 
 </div>
 
+<br />
+
+---
+
 ## ⚙️ 𝐓𝐞𝐜𝐡 𝐀𝐫𝐬𝐞𝐧𝐚𝐥
 
 <div align="center">
@@ -46,25 +60,37 @@
 ### 💻 Languages
 <img src="https://skillicons.dev/icons?i=python,js,html,css" />
 
+<br />
+
 ### ⚙️ Backend
 <img src="https://skillicons.dev/icons?i=nodejs,flask,fastapi,dotnet" />
+
+<br />
 
 ### 🤖 AI
 <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
 <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+
+<br />
 
 ### 🛡️ Cybersecurity
 <img src="https://skillicons.dev/icons?i=linux" />
 <img src="https://img.shields.io/badge/Parrot_OS-FF6B35?style=for-the-badge&logo=parrot&logoColor=white" alt="Parrot OS" />
 <img src="https://img.shields.io/badge/OSINT-FF2E63?style=for-the-badge&logo=shield&logoColor=white" alt="OSINT" />
 
+<br />
+
 ### 🗄️ Databases
 <img src="https://skillicons.dev/icons?i=supabase,mysql,mongodb" />
+
+<br />
 
 ### ☁️ DevOps
 <img src="https://skillicons.dev/icons?i=docker,netlify,vercel,githubactions" />
 <img src="https://img.shields.io/badge/Railway-000000?style=for-the-badge&logo=railway&logoColor=white" alt="Railway" />
 <img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white" alt="Render" />
+
+<br />
 
 ### 🛠️ Tools
 <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,discord,discordjs" />
@@ -74,6 +100,10 @@
 
 </div>
 
+<br />
+
+---
+
 ## 🌌 𝐇𝐄𝐀𝐕𝐄𝐍 𝐒𝐎𝐂𝐈𝐄𝐓𝐘 !
 
 <p align="center"><samp>🎮 GAME • 💬 CONNECT • 🌌 BELONG</samp></p>
@@ -81,12 +111,16 @@
 <p align="center"><i>Where good games turn into good memories.</i></p>
 <p align="center"><a href="https://discord.gg/Y3HFsQ3m9m">🌐 Join Heaven Society</a></p>
 
+<br />
+
+---
+
 ## 🔗 𝐂𝐨𝐧𝐧𝐞𝐜𝐭
 
 <div align="center">
 
 <a href="https://github.com/AshwinSelvaraj-19"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://ashwinselvaraj-19.github.io/PORTFOLIO/"><img src="https://img.shields.io/badge/Portfolio-FF6B35?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://ashwinselvaraj19.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-FF6B35?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/ashwin-selvaraj-46b7913a9/"><img src="https://img.shields.io/badge/LinkedIn-0099FF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://discord.gg/Y3HFsQ3m9m"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 <a href="https://instagram.com/hvn.phoenix"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
