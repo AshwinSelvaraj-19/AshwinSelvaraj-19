@@ -12,28 +12,28 @@
 
 <br />
 
-## 🧠 𝐀𝐛𝐨𝐮𝐭 𝐌𝐞
+## 🧠 𝖠𝖻𝗈𝗎𝗍 𝖬𝖾
 
 <p align="center">I’m a developer who enjoys turning ideas into real, working software — <b>web, desktop, and cloud</b>, exploring <b>AI, cybersecurity, automation, and backend systems</b>.</p>
 
-<p align="center">⚡ Build what I’m curious about • 🧠 Learn by experimenting • 🔧 Improve through real projects</p>
+<p align="center">⚡ 𝖡𝗎𝗂𝗅𝖽 𝗐𝗁𝖺𝗍 𝖨’𝗆 𝖼𝗎𝗋𝗂𝗈𝗎𝗌 𝖺𝖻𝗈𝗎𝗍 • 🧠 𝖫𝖾𝖺𝗋𝗇 𝖻𝗒 𝖾𝗑𝗉𝖾𝗋𝗂𝗆𝖾𝗇𝗍𝗂𝗇𝗀 • 🔧 𝖨𝗆𝗉𝗋𝗈𝗏𝖾 𝗍𝗁𝗋𝗈𝗎𝗀𝗁 𝗋𝖾𝖺𝗅 𝗉𝗋𝗈𝗃𝖾𝖼𝗍𝗌</p>
 
 <br />
 
 ---
 
-## 🚀 𝐏𝐫𝐨𝐝𝐮𝐜𝐭𝐬 & 𝐏𝐫𝐨𝐣𝐞𝐜𝐭𝐬
+## 🚀 𝖯𝗋𝗈𝖽𝗎𝖼𝗍𝗌 & 𝖯𝗋𝗈𝗃𝖾𝖼𝗍𝗌
 
 <div align="center">
 
-| Product | Overview | Status |
+| 𝖯𝗋𝗈𝖽𝗎𝖼𝗍 | 𝖮𝗏𝖾𝗋𝗏𝗂𝖾𝗐 | 𝖲𝗍𝖺𝗍𝗎𝗌 |
 | :------ | :------- | :----: |
-| 🚗 **Smart Parking Management** | Web-based parking platform built with Supabase, featuring vehicle tracking, token management, and real-time operations. | ✅ Completed |
-| 🛡 **Threat Detection System** | AI-powered desktop antivirus focused on intelligent threat detection, modern security architecture, and real-time protection. | 🚧 Active |
-| 🎤 **Heaven Amplifier Mic** | Desktop microphone enhancement software featuring real-time DSP audio effects, preset management, and a secure licensing system. | ✅ Completed |
-| 🚑 **Emergency Route Optimizer** | Intelligent route optimization system designed to improve emergency response through efficient path planning. | ✅ Completed |
-| 🛠 **Discord Security and Anti-Nuke Application** | Comprehensive moderation and server management bot with role automation, logging, utility commands, and configurable settings. | 🚧 In Development |
-| ⚡ **More Coming Soon** | Continuously building new AI, cybersecurity, automation, productivity, and Discord-based software solutions. | 🔄 Ongoing |
+| 🚗 **𝖲𝗆𝖺𝗋𝗍 𝖯𝖺𝗋𝗄𝗂𝗇𝗀 𝖬𝖺𝗇𝖺𝗀𝖾𝗆𝖾𝗇𝗍** | Web-based parking platform built with Supabase, featuring vehicle tracking, token management, and real-time operations. | ✅ Completed |
+| 🛡 **𝖳𝗁𝗋𝖾𝖺𝗍 𝖣𝖾𝗍𝖾𝖼𝗍𝗂𝗈𝗇 𝖲𝗒𝗌𝗍𝖾𝗆** | AI-powered desktop antivirus focused on intelligent threat detection, modern security architecture, and real-time protection. | 🚧 Active |
+| 🎤 **𝖧𝖾𝖺𝗏𝖾𝗇 𝖠𝗆𝗉𝗅𝗂𝖿𝗂𝖾𝗋 𝖬𝗂𝖼** | Desktop microphone enhancement software featuring real-time DSP audio effects, preset management, and a secure licensing system. | ✅ Completed |
+| 🚑 **𝖤𝗆𝖾𝗋𝗀𝖾𝗇𝖼𝗒 𝖱𝗈𝗎𝗍𝖾 𝖮𝗉𝗍𝗂𝗆𝗂𝗓𝖾𝗋** | Intelligent route optimization system designed to improve emergency response through efficient path planning. | ✅ Completed |
+| 🛠 **𝖣𝗂𝗌𝖼𝗈𝗋𝖽 𝖲𝖾𝖼𝗎𝗋𝗂𝗍𝗒 𝖺𝗇𝖽 𝖠𝗇𝗍𝗂-𝖭𝗎𝗄𝖾 𝖠𝗉𝗉𝗅𝗂𝖼𝖺𝗍𝗂𝗈𝗇** | Comprehensive moderation and server management bot with role automation, logging, utility commands, and configurable settings. | 🚧 In Development |
+| ⚡ **𝖬𝗈𝗋𝖾 𝖢𝗈𝗆𝗂𝗇𝗀 𝖲𝗈𝗈𝗇** | Continuously building new AI, cybersecurity, automation, productivity, and Discord-based software solutions. | 🔄 Ongoing |
 
 </div>
 
