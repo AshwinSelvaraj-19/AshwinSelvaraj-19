@@ -46,7 +46,7 @@
 <img src="assets/icons/python.svg" width="52" height="52" alt="python" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/javascript.svg" width="52" height="52" alt="javascript" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/html5.svg" width="52" height="52" alt="html5" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/css3.svg" width="52" height="52" alt="css3" />
 
 ### ⚙️ Backend
-<img src="assets/icons/nodejs.svg" width="52" height="52" alt="nodejs" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/flask.svg" width="52" height="52" alt="flask" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/fastapi.svg" width="52" height="52" alt="fastapi" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/dotnet.svg" width="52" height="52" alt="dotnet" />
+<img src="assets/icons/nodejs.svg" width="52" height="52" alt="nodejs" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/flask-original.svg" width="52" height="52" alt="flask" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/fastapi.svg" width="52" height="52" alt="fastapi" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/dotnet.svg" width="52" height="52" alt="dotnet" />
 
 ### 🤖 AI
 <img src="assets/icons/ollama.svg" width="52" height="52" alt="ollama" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/huggingface.svg" width="52" height="52" alt="huggingface" />
@@ -61,7 +61,7 @@
 <img src="assets/icons/docker.svg" width="52" height="52" alt="docker" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/netlify.svg" width="52" height="52" alt="netlify" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/vercel.svg" width="52" height="52" alt="vercel" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/githubactions.svg" width="52" height="52" alt="githubactions" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/railway.svg" width="52" height="52" alt="railway" />
 
 ### 🛠️ Tools
-<img src="assets/icons/git.svg" width="52" height="52" alt="git" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/github.svg" width="52" height="52" alt="github" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/vscode.svg" width="52" height="52" alt="vscode" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/androidstudio.svg" width="52" height="52" alt="androidstudio" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/discordpy.svg" width="52" height="52" alt="discordpy" />
+<img src="assets/icons/git.svg" width="52" height="52" alt="git" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/github.svg" width="52" height="52" alt="github" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/vscode.svg" width="52" height="52" alt="vscode" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/androidstudio-original.svg" width="52" height="52" alt="androidstudio" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/icons/discordpy.svg" width="52" height="52" alt="discordpy" />
 
 </div>
 
@@ -84,19 +84,13 @@
 
 <div align="center">
 
-<a href="https://github.com/AshwinSelvaraj-19"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://ashwinselvaraj19.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-FF6B35?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/ashwin-selvaraj-46b7913a9/"><img src="https://img.shields.io/badge/LinkedIn-0099FF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://discord.gg/Y3HFsQ3m9m"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-<a href="https://instagram.com/hvn.phoenix"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="https://www.youtube.com/@phoenixlive19"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-<a href="mailto:ashwinselvaraj19@gmail.com"><img src="https://img.shields.io/badge/Email-FF2E63?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/AshwinSelvaraj-19"><img src="assets/connect/github.svg" width="64" height="64" alt="GitHub" /></a>&nbsp;&nbsp;&nbsp;<a href="https://ashwinselvaraj19.netlify.app/"><img src="assets/connect/portfolio.svg" width="64" height="64" alt="Portfolio" /></a>&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/ashwin-selvaraj-46b7913a9/"><img src="assets/connect/linkedin.svg" width="64" height="64" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;<a href="https://discord.gg/Y3HFsQ3m9m"><img src="assets/connect/discord.svg" width="64" height="64" alt="Discord" /></a>&nbsp;&nbsp;&nbsp;<a href="https://instagram.com/hvn.phoenix"><img src="assets/connect/instagram.svg" width="64" height="64" alt="Instagram" /></a>&nbsp;&nbsp;&nbsp;<a href="https://www.youtube.com/@phoenixlive19"><img src="assets/connect/youtube.svg" width="64" height="64" alt="YouTube" /></a>&nbsp;&nbsp;&nbsp;<a href="mailto:ashwinselvaraj19@gmail.com"><img src="assets/connect/email.svg" width="64" height="64" alt="Email" /></a>
 
 <br />
 
 
 <img src="assets/footer-v4.svg" width="100%" />
 
-
+<sub>Tamil Nadu, India — building software that holds up under real conditions.</sub>
 
 </div>
