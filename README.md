@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/header-v3.svg" width="100%" />
+<img src="assets/header-v4.svg" width="100%" />
 
-<img src="assets/typing-v3.svg" alt="Typing SVG" />
+<img src="assets/typing-v4.svg" width="100%" alt="Typing SVG" />
 
 ![Profile Views](assets/badge-views.svg)
 ![Followers](assets/badge-followers.svg)
@@ -134,7 +134,7 @@
 
 <br />
 
-<img src="assets/footer-v3.svg" width="100%" />
+<img src="assets/footer-v4.svg" width="100%" />
 
 <sub>Tamil Nadu, India — building software that holds up under real conditions.</sub>
 
