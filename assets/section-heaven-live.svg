@@ -39,14 +39,14 @@
     <animateTransform attributeName="transform" type="translate" values="0 10; 0 0" dur="0.7s" begin="0.5s" fill="freeze"/>
     <rect x="48" y="172" width="248" height="86" rx="14" fill="#111B2E" stroke="#334155" stroke-width="1"/>
     <text x="172" y="200" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="800" fill="#94A3B8" text-anchor="middle" letter-spacing="2">👥  MEMBERS</text>
-    <text id="stat-members" x="172" y="238" font-family="'Arial Black', 'Segoe UI Black', 'Segoe UI', sans-serif" font-size="30" font-weight="900" fill="#F8FAFC" text-anchor="middle">775</text>
+    <text id="stat-members" x="172" y="238" font-family="'Arial Black', 'Segoe UI Black', 'Segoe UI', sans-serif" font-size="30" font-weight="900" fill="#F8FAFC" text-anchor="middle">778</text>
   </g>
   <g opacity="0">
     <animate attributeName="opacity" values="0;1" dur="0.7s" begin="0.65s" fill="freeze"/>
     <animateTransform attributeName="transform" type="translate" values="0 10; 0 0" dur="0.7s" begin="0.65s" fill="freeze"/>
     <rect x="303" y="172" width="248" height="86" rx="14" fill="#111B2E" stroke="#334155" stroke-width="1"/>
     <text x="427" y="200" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="800" fill="#94A3B8" text-anchor="middle" letter-spacing="2">🟢  ONLINE NOW</text>
-    <text id="stat-online" x="427" y="238" font-family="'Arial Black', 'Segoe UI Black', 'Segoe UI', sans-serif" font-size="30" font-weight="900" fill="#F8FAFC" text-anchor="middle">87</text>
+    <text id="stat-online" x="427" y="238" font-family="'Arial Black', 'Segoe UI Black', 'Segoe UI', sans-serif" font-size="30" font-weight="900" fill="#F8FAFC" text-anchor="middle">102</text>
   </g>
   <g opacity="0">
     <animate attributeName="opacity" values="0;1" dur="0.7s" begin="0.8s" fill="freeze"/>
@@ -66,5 +66,5 @@
   <text x="600" y="344" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#94A3B8">career, gaming and chilling.</text>
   <line x1="48" y1="368" x2="806" y2="368" stroke="#334155" stroke-width="1" opacity="0.6"/>
   <text x="48" y="398" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#64748B" letter-spacing="3">🎮  GAME  •  💬  CONNECT  •  🌌  BELONG</text>
-  <text id="stat-checked" x="806" y="398" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748B" text-anchor="end">Live counts checked 2026-12-02 23:07 IST via Discord</text>
+  <text id="stat-checked" x="806" y="398" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748B" text-anchor="end">Live counts checked 2026-12-03 21:25 IST via Discord</text>
 </svg>
