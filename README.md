@@ -22,7 +22,7 @@
 <img src="assets/divider-3d.svg" width="100%" alt="" />
 <br />
 
-<img src="assets/section-products-grid-v3.svg" width="100%" alt="Products and Projects" />
+<img src="assets/section-products-grid-v4.svg" width="100%" alt="Products and Projects" />
 
 <img src="assets/divider-3d.svg" width="100%" alt="" />
 <br />
