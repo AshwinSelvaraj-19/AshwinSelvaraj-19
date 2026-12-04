@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="330" viewBox="0 0 854 330">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="0.55" stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="0.5" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip"><rect x="2" y="2" width="850" height="326" rx="16"/></clipPath>
+  </defs>
+  <rect width="854" height="330" rx="16" fill="url(#bg)"/>
+  <rect x="2" y="2" width="850" height="326" rx="16" fill="url(#shine)" clip-path="url(#clip)">
+    <animate attributeName="x" values="-850;850;-850" dur="7s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="2" y="2" width="850" height="3" fill="url(#ac)" opacity="0.9"/>
+  <rect x="48" y="30" width="40" height="40" rx="12" fill="url(#ac)"/>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -3; 0 0" dur="4s" repeatCount="indefinite"/>
+<g fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="68" cy="42.3" r="4.8"/><path d="M 59.4 60.1 C 59.4 51.9, 63.7 49.5, 68 49.5 C 72.3 49.5, 76.6 51.9, 76.6 60.1"/></g>
+  </g>
+  <text x="104" y="64" font-family="'Arial Black', 'Segoe UI Black', 'Segoe UI', sans-serif" font-size="30" font-weight="900" fill="#F8FAFC" letter-spacing="1">About Me
+    <animate attributeName="opacity" values="0;1" dur="0.8s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" values="-16 0; 0 0" dur="0.8s" fill="freeze"/>
+  </text>
+  <rect x="104" y="80" width="120" height="4" rx="2" fill="url(#ac)">
+    <animate attributeName="width" values="0;120" dur="1s" begin="0.4s" fill="freeze"/>
+  </rect>
+  <text x="48" y="128" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="800" fill="#38BDF8" letter-spacing="3">WHO I AM</text>
+  <text x="48" y="154" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#CBD5E1">I’m a developer who enjoys turning ideas into real, working software —</text>
+  <text x="48" y="178" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#CBD5E1">web, desktop, and cloud, exploring AI, cybersecurity, automation</text>
+  <text x="48" y="202" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#CBD5E1">and backend systems.</text>
+  <text x="48" y="240" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="800" fill="#38BDF8" letter-spacing="3">WHAT I FOCUS ON</text>
+  <g fill="none" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="57" cy="264" r="7.6"/><ellipse cx="57" cy="264" rx="3.2" ry="7.6"/><path d="M 49.4 264 L 64.6 264"/></g>
+  <text x="72" y="270" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#E2E8F0">Web, Desktop &amp; Cloud</text>
+  <g fill="none" stroke="#F59E0B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="452" y="259" width="10.1" height="10.1" rx="1.4"/><rect x="454.8" y="261.8" width="4.3" height="4.3"/><path d="M 454.1 259 L 454.1 256.4"/><path d="M 454.1 269 L 454.1 271.6"/><path d="M 452 261.1 L 449.4 261.1"/><path d="M 462 261.1 L 464.6 261.1"/><path d="M 457 259 L 457 256.4"/><path d="M 457 269 L 457 271.6"/><path d="M 452 264 L 449.4 264"/><path d="M 462 264 L 464.6 264"/><path d="M 459.9 259 L 459.9 256.4"/><path d="M 459.9 269 L 459.9 271.6"/><path d="M 452 266.9 L 449.4 266.9"/><path d="M 462 266.9 L 464.6 266.9"/></g>
+  <text x="472" y="270" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#E2E8F0">AI &amp; Backend Systems</text>
+  <path d="M 50.5 288.6 L 57 286.8 L 63.5 288.6 V 295.4 C 63.5 298.7, 60.2 300.8, 57 301.6 C 53.8 300.8, 50.5 298.7, 50.5 295.4 Z" fill="#34D399"/><polyline points="53.9,294.4 56.1,296.5 60.4,291.8" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="72" y="300" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#E2E8F0">Cybersecurity &amp; Automation</text>
+  <g fill="none" stroke="#FB923C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M 449.4 289.5 L 464.6 289.5"/><path d="M 449.4 294 L 464.6 294"/><path d="M 449.4 298.5 L 464.6 298.5"/></g><circle cx="454.5" cy="289.5" r="2" fill="#0F172A" stroke="#FB923C" stroke-width="1.6"/><circle cx="460.2" cy="294" r="2" fill="#0F172A" stroke="#FB923C" stroke-width="1.6"/><circle cx="456.1" cy="298.5" r="2" fill="#0F172A" stroke="#FB923C" stroke-width="1.6"/>
+  <text x="472" y="300" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#E2E8F0">Real, working software — not demos</text>
+</svg>
