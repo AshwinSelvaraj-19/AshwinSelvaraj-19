@@ -38,7 +38,7 @@
 <img src="assets/divider-3d.svg" width="100%" alt="" />
 <br />
 
-<img src="assets/section-arsenal-v2.svg" width="100%" alt="Tech Arsenal" />
+<img src="assets/section-arsenal-v3.svg" width="100%" alt="Tech Arsenal" />
 
 <div align="left">
 
