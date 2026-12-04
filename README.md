@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header-v11.svg" width="100%" />
+<img src="assets/header-v12.svg" width="100%" />
 
 </div>
 
@@ -17,17 +17,17 @@
 <img src="assets/divider-3d.svg" width="100%" alt="" />
 <br />
 
-<img src="assets/section-about-v2.svg" width="100%" alt="About Me" />
+<img src="assets/section-about-v3.svg" width="100%" alt="About Me" />
 
 <img src="assets/divider-3d.svg" width="100%" alt="" />
 <br />
 
-<img src="assets/section-products-grid.svg" width="100%" alt="Products and Projects" />
+<img src="assets/section-products-grid-v2.svg" width="100%" alt="Products and Projects" />
 
 <img src="assets/divider-3d.svg" width="100%" alt="" />
 <br />
 
-<img src="assets/section-contribution.svg" width="100%" alt="Contribution Board" />
+<img src="assets/section-contribution-v2.svg" width="100%" alt="Contribution Board" />
 
 <div align="center">
 
@@ -38,7 +38,7 @@
 <img src="assets/divider-3d.svg" width="100%" alt="" />
 <br />
 
-<img src="assets/section-arsenal.svg" width="100%" alt="Tech Arsenal" />
+<img src="assets/section-arsenal-v2.svg" width="100%" alt="Tech Arsenal" />
 
 <div align="left">
 
@@ -61,7 +61,7 @@
 <img src="assets/divider-3d.svg" width="100%" alt="" />
 <br />
 
-<img src="assets/section-heaven-live.svg" width="100%" alt="Heaven Society" />
+<img src="assets/section-heaven-live-v2.svg" width="100%" alt="Heaven Society" />
 
 <div align="center">
 
@@ -73,7 +73,7 @@
 <img src="assets/divider-3d.svg" width="100%" alt="" />
 <br />
 
-<img src="assets/section-connect.svg" width="100%" alt="Connect" />
+<img src="assets/section-connect-v2.svg" width="100%" alt="Connect" />
 
 <div align="center">
 
