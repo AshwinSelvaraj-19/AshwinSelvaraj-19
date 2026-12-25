@@ -49,7 +49,7 @@
     <rect x="303" y="172" width="248" height="86" rx="14" fill="#111B2E" stroke="#334155" stroke-width="1"/>
     <circle cx="363" cy="193" r="4.6" fill="none" stroke="#22C55E" stroke-opacity="0.4" stroke-width="0.7"/><circle cx="363" cy="193" r="2.6" fill="#22C55E"/>
     <text x="427" y="200" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="800" fill="#94A3B8" text-anchor="middle" letter-spacing="2">ONLINE NOW</text>
-    <text id="stat-online" x="427" y="238" font-family="'Arial Black', 'Segoe UI Black', 'Segoe UI', sans-serif" font-size="30" font-weight="900" fill="#F8FAFC" text-anchor="middle">133</text>
+    <text id="stat-online" x="427" y="238" font-family="'Arial Black', 'Segoe UI Black', 'Segoe UI', sans-serif" font-size="30" font-weight="900" fill="#F8FAFC" text-anchor="middle">126</text>
   </g>
   <g opacity="0">
     <animate attributeName="opacity" values="0;1" dur="0.7s" begin="0.8s" fill="freeze"/>
@@ -80,5 +80,5 @@
   <text x="290" y="398" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#64748B" letter-spacing="3">•</text>
   <polygon points="322,384.3 323.6,389.4 328.7,391 323.6,392.6 322,397.7 320.4,392.6 315.3,391 320.4,389.4" fill="#F59E0B"/>
   <text x="336" y="398" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#64748B" letter-spacing="3">BELONG</text>
-  <text id="stat-checked" x="806" y="398" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748B" text-anchor="end">Live counts checked 2026-12-24 20:57 IST via Discord</text>
+  <text id="stat-checked" x="806" y="398" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748B" text-anchor="end">Live counts checked 2026-12-25 20:59 IST via Discord</text>
 </svg>
