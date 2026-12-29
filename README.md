@@ -27,7 +27,7 @@
 <img src="assets/divider-3d.svg" width="100%" alt="" />
 <br />
 
-<img src="assets/section-contribution-v2.svg" width="100%" alt="Contribution Board" />
+<img src="assets/section-contribution-v3.svg" width="100%" alt="Contribution Board" />
 
 <div align="center">
 
