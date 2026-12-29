@@ -27,13 +27,7 @@
 <img src="assets/divider-3d.svg" width="100%" alt="" />
 <br />
 
-<img src="assets/section-contribution-v3.svg" width="100%" alt="Contribution Board" />
-
-<div align="center">
-
-<img src="https://pacman.abozanona.me?username=AshwinSelvaraj-19" width="100%" />
-
-</div>
+<img src="assets/section-contribution-v4.svg" width="100%" alt="Contribution Board" />
 
 <img src="assets/divider-3d.svg" width="100%" alt="" />
 <br />
