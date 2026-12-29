@@ -17,7 +17,7 @@
 <img src="assets/divider-3d.svg" width="100%" alt="" />
 <br />
 
-<img src="assets/section-about-v4.svg" width="100%" alt="About Me" />
+<img src="assets/section-about-v5.svg" width="100%" alt="About Me" />
 
 <img src="assets/divider-3d.svg" width="100%" alt="" />
 <br />
