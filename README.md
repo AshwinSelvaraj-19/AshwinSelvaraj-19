@@ -38,14 +38,14 @@
 <img src="assets/divider-3d.svg" width="100%" alt="" />
 <br />
 
-<img src="assets/section-arsenal-v4.svg" width="100%" alt="Tech Arsenal" />
+<img src="assets/section-arsenal-v6.svg" width="100%" alt="Tech Arsenal" />
 
 </div>
 
 <img src="assets/divider-3d.svg" width="100%" alt="" />
 <br />
 
-<img src="assets/section-heaven-live-v2.svg" width="100%" alt="Heaven Society" />
+<img src="assets/section-heaven-live-v3.svg" width="100%" alt="Heaven Society" />
 
 <div align="center">
 
