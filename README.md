@@ -57,7 +57,7 @@
 <img src="assets/divider-3d.svg" width="100%" alt="" />
 <br />
 
-<img src="assets/section-connect-v2.svg" width="100%" alt="Connect" />
+<img src="assets/section-connect-v3.svg" width="100%" alt="Connect" />
 
 <div align="center">
 
@@ -66,8 +66,7 @@
 <img src="assets/divider-3d.svg" width="100%" alt="" />
 <br />
 
-<img src="assets/footer-v4.svg" width="100%" />
+<img src="assets/footer-v5.svg" width="100%" />
 
-<sub>Tamil Nadu, India — building software that holds up under real conditions.</sub>
 
 </div>
