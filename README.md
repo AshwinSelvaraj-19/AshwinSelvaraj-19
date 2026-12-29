@@ -57,7 +57,7 @@
 <img src="assets/divider-3d.svg" width="100%" alt="" />
 <br />
 
-<img src="assets/section-connect-v3.svg" width="100%" alt="Connect" />
+<img src="assets/section-connect-v4.svg" width="100%" alt="Connect" />
 
 <div align="center">
 
@@ -66,7 +66,7 @@
 <img src="assets/divider-3d.svg" width="100%" alt="" />
 <br />
 
-<img src="assets/footer-v5.svg" width="100%" />
+<img src="assets/footer-v6.svg" width="100%" />
 
 
 </div>
