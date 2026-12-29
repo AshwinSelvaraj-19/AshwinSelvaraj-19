@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="330" viewBox="0 0 920 330" role="img">
+<title>About Ashwin Selvaraj</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0A1628"/><stop offset="1" stop-color="#0D1F3C"/>
+  </linearGradient>
+  <clipPath id="card"><rect width="920" height="330" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#card)">
+  <rect width="920" height="330" fill="url(#bg)"/>
+  <rect width="920" height="4" fill="#D4AF37"/>
+  <text x="44" y="66" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="800" fill="#F8FAFC">About Me</text>
+  <rect x="46" y="80" width="56" height="3.5" rx="1.75" fill="#D4AF37"/>
+  <text x="44" y="126" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="19.5" fill="#EAF6FF">I&apos;m a developer who enjoys turning ideas into real, working software — web, desktop,</text>
+  <text x="44" y="156" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="19.5" fill="#EAF6FF">and cloud, exploring AI, cybersecurity, automation, and backend systems.</text>
+  <text x="44" y="194" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16.5" font-weight="600" fill="#BEE1E6">Build what I&apos;m curious about • Learn by experimenting • Improve through real projects</text>
+  <rect x="44" y="218" width="202" height="72" rx="14" fill="#10233F" stroke="#1E3A5F"/>
+  <circle cx="68" cy="242" r="4.5" fill="#D4AF37"/>
+  <text x="84" y="249" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16.5" font-weight="700" fill="#F8FAFC">Web, Desktop</text>
+  <text x="68" y="274" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#BEE1E6">&amp; Cloud</text>
+<rect x="262" y="218" width="202" height="72" rx="14" fill="#10233F" stroke="#1E3A5F"/>
+  <circle cx="286" cy="242" r="4.5" fill="#D4AF37"/>
+  <text x="302" y="249" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16.5" font-weight="700" fill="#F8FAFC">AI &amp; Backend</text>
+  <text x="286" y="274" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#BEE1E6">Systems</text>
+<rect x="480" y="218" width="202" height="72" rx="14" fill="#10233F" stroke="#1E3A5F"/>
+  <circle cx="504" cy="242" r="4.5" fill="#D4AF37"/>
+  <text x="520" y="249" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16.5" font-weight="700" fill="#F8FAFC">Cybersecurity &amp;</text>
+  <text x="504" y="274" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#BEE1E6">Automation</text>
+<rect x="698" y="218" width="202" height="72" rx="14" fill="#10233F" stroke="#1E3A5F"/>
+  <circle cx="722" cy="242" r="4.5" fill="#D4AF37"/>
+  <text x="738" y="249" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16.5" font-weight="700" fill="#F8FAFC">Real, working</text>
+  <text x="722" y="274" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#BEE1E6">software — not demos</text>
+
+</g>
+</svg>
