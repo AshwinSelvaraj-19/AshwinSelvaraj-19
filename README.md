@@ -27,7 +27,9 @@
 <img src="assets/divider-3d.svg" width="100%" alt="" />
 <br />
 
-<img src="assets/section-contribution-v4.svg" width="100%" alt="Contribution Board" />
+<img src="assets/section-contribution-v3.svg" width="100%" alt="Contribution Board" />
+
+<img src="assets/section-contribution-snake.svg" width="100%" alt="Contribution Snake" />
 
 <img src="assets/divider-3d.svg" width="100%" alt="" />
 <br />
