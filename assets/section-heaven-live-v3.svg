@@ -29,13 +29,13 @@
   <text x="194" y="150" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16.5" fill="#33506E">Where good games turn into good memories.</text>
   <text x="876" y="92" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#1D4ED8" text-anchor="end">GAME • CONNECT • BELONG</text>
   <rect x="44" y="196" width="266" height="92" rx="16" fill="#FFFFFF" fill-opacity="0.9" stroke="#B9D4EC"/>
-  <text id="stat-members" x="177" y="244" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="36" font-weight="800" fill="#0A2547" text-anchor="middle">878</text>
+  <text id="stat-members" x="177" y="244" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="36" font-weight="800" fill="#0A2547" text-anchor="middle">887</text>
   <text x="177" y="272" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="2" fill="#1D4ED8" text-anchor="middle">MEMBERS</text>
 <rect x="326" y="196" width="266" height="92" rx="16" fill="#FFFFFF" fill-opacity="0.9" stroke="#B9D4EC"/>
-  <text id="stat-online" x="459" y="244" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="36" font-weight="800" fill="#0A2547" text-anchor="middle">149</text>
+  <text id="stat-online" x="459" y="244" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="36" font-weight="800" fill="#0A2547" text-anchor="middle">128</text>
   <text x="459" y="272" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="2" fill="#1D4ED8" text-anchor="middle">ONLINE NOW</text>
 <rect x="608" y="196" width="266" height="92" rx="16" fill="#FFFFFF" fill-opacity="0.9" stroke="#B9D4EC"/>
-  <text id="stat-boosts" x="741" y="244" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="36" font-weight="800" fill="#0A2547" text-anchor="middle">18</text>
+  <text id="stat-boosts" x="741" y="244" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="36" font-weight="800" fill="#0A2547" text-anchor="middle">21</text>
   <text x="741" y="272" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="2" fill="#1D4ED8" text-anchor="middle">BOOSTS — LEVEL 2</text>
 
   <rect x="44" y="304" width="266" height="76" rx="16" fill="#FFFFFF" fill-opacity="0.88" stroke="#B9D4EC"/>
@@ -54,6 +54,6 @@
   <text x="630" y="356" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#33506E">Developers growing together —</text>
   <text x="630" y="373" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#33506E">career, gaming and chilling.</text>
 
-  <text id="stat-checked" x="876" y="410" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#5B7A99" text-anchor="end">Live counts checked 2026-12-30 20:57 IST via Discord</text>
+  <text id="stat-checked" x="876" y="410" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#5B7A99" text-anchor="end">Live counts checked 2026-12-31 20:57 IST via Discord</text>
 </g>
 </svg>
